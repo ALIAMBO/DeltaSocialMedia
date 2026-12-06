@@ -1,0 +1,10 @@
+# Copy to terraform.tfvars (git-ignored) and fill in.
+tenancy_ocid = "ocid1.tenancy.oc1..CHANGE_ME"
+
+# Optional overrides:
+# region              = "ap-singapore-1"
+# ssh_public_key_path = "~/.ssh/id_ed25519.pub"
+# ssh_allowed_cidr    = "0.0.0.0/0"
+
+# The DuckDNS token is NOT set here. Export it instead:
+#   export TF_VAR_duckdns_token=...
