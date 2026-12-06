@@ -79,3 +79,14 @@ variable "duckdns_token" {
   type        = string
   sensitive   = true
 }
+
+variable "budget_alert_user_ocid" {
+  description = "OCI user whose email receives budget alerts (the `user=` line in ~/.oci/config)."
+  type        = string
+}
+
+variable "budget_amount" {
+  description = "Monthly budget in the account's currency. Alerts fire on any actual spend and on a forecast above this."
+  type        = number
+  default     = 1
+}
